@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div id="calculator">
+    <input type="text" id="display">
+    <div id="keys">
+    <button onclick="clickTo('+')" class="operator">+</button>
+    <button onclick="clickTo('7')">7</button>
+    <button onclick="clickTo('8')">8</button>
+    <button onclick="clickTo('9')">9</button>
+    <button onclick="clickTo('-')" class="operator">-</button>
+    <button onclick="clickTo('4')">4</button>
+    <button onclick="clickTo('5')">5</button>
+    <button onclick="clickTo('6')">6</button>
+    <button onclick="clickTo('*')" class="operator">*</button>
+    <button onclick="clickTo('1')">1</button>
+    <button onclick="clickTo('2')">2</button>
+    <button onclick="clickTo('3')">3</button>
+    <button onclick="clickTo('/')" class="operator">/</button>
+    <button onclick="clickTo('0')" >0</button>
+    <button onclick="clickTo('.')">.</button>
+    <button id="answer" onclick="questAnswer()">=</button>
+    <button id="clear" onclick="clearDisp()" class="operator">C</button>
+    </div>
+    </div>
+    
+    
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
